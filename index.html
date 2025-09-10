@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music player - Shubham</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <!-- <h1>Welcome to the Indus Music player</h1> -->
+    <!-- <h2>We presents a simple music player</h2> -->
+    <!-- <img src="logo3.svg" alt="My Logo" width="150" height="150"> -->
+    <div class="container">
+
+        <div class="left bg-black">
+            <div class="main-content">
+                <div class="home bg-grey rounded m-1 p-1">
+
+                    <div class="LOGO1"><img style="width:49px; padding-left:5px;" src="/Svg Files/logo.svg"
+                            alt="Music player LOGO">
+                        <h1>Indus Player</h1>
+                    </div>
+                    <ul>
+                        <li><img class="invert" src="/Svg Files/home.svg" alt="HOME">
+                            <h2>HOME</h2>
+                        </li>
+                    </ul>
+                </div>
+                <div class="library bg-grey rounded m-1 p-1">
+                    <div class="heading">
+                        <img style="width: 30px;" class="invert" src="/Svg Files/playist.svg" alt="">
+                        <h2 style="font-size: 30px;">Your library</h2>
+                    </div>
+                    <div class="queue">
+                        <h3>Selected Songs</h3>
+                        <button id="play-all" class="play-all-btn">▶ Play All</button>
+                        <ul id="queue-list">
+                            <!-- selected songs yaha add honge -->
+                        </ul>
+                    </div>
+
+
+                </div>
+            </div>
+            <div class="footer">
+                <p>🎶 Your Music, Your Vibes | Created by Shubham</p>
+                <div class="links">
+
+                    <a href="#">About</a> <br>
+                    <a href="#">Privacy</a> <br>
+                    <a href="#">Help</a> <br>
+                </div>
+
+            </div> <!--footer ko band kiya-->
+        </div> <!--left black-->
+
+
+
+        <div class="right rounded bg-black ">
+            <!-- i am very fine. Please thank you.
+        -->
+            <!--Navigation bar-->
+            <div class="navbar ">
+                <div class="search-bar">
+                    <i><img width="30px" height="auto" class="invert" src="/Svg Files/search.svg" alt="search">
+                    </i>
+                    <div>
+                        <input type="text" placeholder="Search your favourite music...  ">
+                    </div>
+
+                </div>
+                <div class="auto-buttons">
+                    <button class="download-btn">Download</button>
+                    <button class="login-btn">Login</button>
+                    <button class="signup-btn">Signup</button>
+                </div>
+
+            </div>
+            <div class="Playists">
+                <h2>Music Playists</h2>
+            </div>
+            <div class="playist-section">
+                <div class="playlist-title">
+                    <h2>Cold Songs</h2>
+                </div>
+                <div class="card-container">
+                    <div class="card " data-song="Songs/coldsongs/music1.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Mera juta hai japani.jpg" alt="Mera Juta hai Japani">
+                        <h2>Mera Juta Hai Japani</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card" data-song="Songs/coldsongs/music2.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Kon Disha me leke chala re batoriya.jpeg"
+                            alt="Kon Disha me leke chala re batoriya">
+                        <h2>Kon Disha me leke chala re batoriya</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card" data-song="Songs/coldsongs/music3.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Jug Jug Jiya e lalanwa.jpg" alt="Jug Jug Jiya e lalanwa.jpg">
+                        <h2>Jug Jug Jiya e lalanwa.jpg</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card" data-song="Songs/coldsongs/music4.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Chahe raho door Chahe raho paas.jpg" alt="Chahe raho door Chahe raho paas">
+                        <h2>Chahe raho door Chahe raho paas</h2>
+                        <p> </p>
+                    </div>
+
+
+                    <div class="card" data-song="Songs/coldsongs/music5.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Kali palak teri gori.jpg" alt="Kali palak teri gori">
+                        <h2>Kali palak teri gori</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card" data-song="Songs/coldsongs/music6.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Chura liya hai tumne jo dil ko.jpg" alt="Chura liya hai tumne jo dil ko">
+                        <h2>Chura liya hai tumne jo dil ko</h2>
+                        <p> </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="playist-section">
+                <div class="playlist-title">
+                    <h2>HOT Songs</h2>
+                </div>
+                <div class="card-container">
+                    <div class="card" data-song="Songs/hotsongs/music7.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Besaram.jpg" alt="Besaram">
+                        <h2>Besaram</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/hotsongs/music8.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Shona Shona.jpg" alt="Shona Shona">
+                        <h2>Shona Shona</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/hotsongs/music9.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Dilber Dilber.jpg" alt="Dilber">
+                        <h2>Dilber Dilber</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/hotsongs/music10.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Garmi.jpg" alt="Garmi">
+                        <h2>Garmi</h2>
+                        <p> </p>
+                    </div>
+
+
+                    <div class="card " data-song="Songs/hotsongs/music11.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Saawariya.jpg" alt="Saawariya">
+                        <h2>Saawariya</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card    " data-song="Songs/hotsongs/music12.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Naach re Patarki.jpg" alt="Naach re Patarki">
+                        <h2>Naach re Patarki</h2>
+                        <p> </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="playist-section">
+                <div class="playlist-title">
+                    <h2>Desh-Bhakti Songs</h2>
+                </div>
+                <div class="card-container">
+                    <div class="card  " data-song="Songs/deshbhaktisongs/music13.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Desh Mere.jpg" alt="Desh Mere">
+                        <h2>Desh Mere</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/deshbhaktisongs/music14.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Mere Mulk Mera Desh.jpeg" alt="Mere Mulk Mera Desh">
+                        <h2>Mere Mulk Mera Desh</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/deshbhaktisongs/music15.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Lehra Do.jpeg" alt="Lehra Do">
+                        <h2>Lehra Do</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/deshbhaktisongs/music16.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Jalwa Tera Jalwaa.jpg" alt="Jalwa Tera Jalwaa">
+                        <h2>Jalwa Tera Jalwaa</h2>
+                        <p> </p>
+                    </div>
+                    <div class="card " data-song="Songs/deshbhaktisongs/music17.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Sare Jahan se Aacha.jpg" alt="Sare Jahan se Aacha">
+                        <h2>Sare Jahan se Aacha</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/deshbhaktisongs/music18.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Bharat Rhna chahiye.jpg" alt="Bharat Rhna chahiye">
+                        <h2>Bharat Rhna chahiye</h2>
+                        <p> </p>
+                    </div>
+
+
+                    <div class="card " data-song="Songs/deshbhaktisongs/music19.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Aatma Nirbhar Ham.jpg" alt="Aatma Nirbhar Ham">
+                        <h2>Aatma Nirbhar Ham</h2>
+                        <p> </p>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+            <div class="playist-section">
+                <div class="playlist-title">
+                    <h2>MOTIVATIONAL Songs</h2>
+                </div>
+                <div class="card-container">
+                    <div class="card " data-song="Songs/motivationalsongs/music20.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Bhaag Milkha Bhaag.jpg" alt="Bhaag Milkha Bhaag">
+                        <h2>Bhaag Milkha Bhaag</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/motivationalsongs/music21.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Bandeya Ye Bandeya.jpg" alt="Bandeya Ye Bandeya">
+                        <h2>Bandeya Ye Bandeya</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/motivationalsongs/music22.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Aashayein.jpeg" alt="Aashayein">
+                        <h2>Aashayein</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/motivationalsongs/music23.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="Banners/Bande hain ham Uske.jpg" alt="Bande hain ham Uske">
+                        <h2>Bande hain ham Uske</h2>
+                        <p> </p>
+                    </div>
+
+
+                    <div class="card " data-song="Songs/motivationalsongs/music24.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Besabriyaan.jpg" alt="Besabriyaan">
+                        <h2>Besabriyaan</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/motivationalsongs/music25.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Toofan.jpg" alt="Toofan">
+                        <h2>Toofan</h2>
+                        <p> </p>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="playist-section">
+                <div class="playlist-title">
+                    <h2>SAD Songs</h2>
+                </div>
+                <div class="card-container">
+                    <div class="card " data-song="Songs/sadsongs/music26.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Sun Raha hai n tu.jpg" alt="Sun Raha hai n tu">
+                        <h2>Sun Raha hai n tu</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/sadsongs/music27.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Zaroorat.jpg" alt="Zaroorat">
+                        <h2>Zaroorat</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/sadsongs/music28.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Tum Hi aana.jpg" alt="Tum Hi aana">
+                        <h2>Tum Hi aana</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/sadsongs/music29.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Is Dard Dil ki Sifarish.jpg" alt="Is Dard Dil ki Sifarish.jpg">
+                        <h2>Is Dard Dil ki Sifarish.jpg</h2>
+                        <p> </p>
+                    </div>
+
+
+                    <div class="card " data-song="Songs/sadsongs/music30.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Hai Dil yeh Mera.jpg" alt="Hai Dil yeh Mera">
+                        <h2>Hai Dil yeh Mera</h2>
+                        <p> </p>
+                    </div>
+
+                    <div class="card " data-song="Songs/sadsongs/music31.mp3">
+                        <div class="play">
+                            <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 490" width="30" height="30">
+                                <circle cx="245" cy="245" r="245" fill="red" />
+                                <polygon points="165.5,121.4 388.8,245 165.5,360.2" fill="white" />
+                            </svg> -->
+
+                        </div>
+                        <img src="/Banners/Waqt ki baatein.jpg" alt="Waqt ki baatein">
+                        <h2>Waqt ki baatein</h2>
+                        <p> </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Music Status Bar -->
+            <div class="music-bar">
+                <div class="song-info">
+                    <span id="song-name">No song playing</span>
+                </div>
+
+                <div class="controls">
+                    <button id="rewind"><img src="/Svg Files/back10.svg" style="width:30px"></button>
+                    <button id="prev"><img src="/Svg Files/left.svg" style="width:30px"></button>
+                    <button id="play-pause"><img src="/Svg Files/play.svg" style="width:30px"></button>
+                    <button id="next"><img src="/Svg Files/right.svg" style="width:30px"></button>
+                    <button id="forward"><img src="/Svg Files/forward10.svg" style="width:30px"></button>
+                </div>
+
+
+
+                <div class="progress">
+                    <span id="current-time">0:00</span>
+                    <input id="progress-bar" type="range" min="0" max="100" value="0">
+                    <span id="duration">0:00</span>
+                </div>
+                <div class="extras">
+  <div class="volume-control">
+    <label for="volume">🔊</label>
+    <input id="volume" type="range" min="0" max="1" step="0.01" value="1">
+  </div>
+
+  <div class="speed-control">
+    <label for="speed">⏩</label>
+    <select id="speed">
+      <option value="0.5">0.5x</option>
+      <option value="0.75">0.75x</option>
+      <option value="1" selected>1x (Normal)</option>
+      <option value="1.25">1.25x</option>
+      <option value="1.5">1.5x</option>
+      <option value="2">2x</option>
+    </select>
+  </div>
+</div>
+
+
+
+                <audio id="audio"></audio>
+            </div>
+
+
+
+        </div>
+    </div>
+
+
+    <!-- 
+    <div>
+
+        <div class="community links">
+
+            <a href="#">Facebook</a> <br>
+            <a href="#">Instagram</a> <br>
+            <a href="#">Youtube</a> <br>
+            <a href="#">X</a> <br>
+        </div>
+        <div class="links Developers">
+
+            <a href="#">About</a> <br>
+            <a href="#">Privacy</a> <br>
+            <a href="#">Help</a> <br>
+        </div>
+        <div class="links Download">
+
+            <a href="#">Playstore</a> <br>
+            <a href="#">App Store</a> <br>
+            <a href="#">Apk Download</a> <br>
+        </div>
+    </div>
+    </div>
+
+    </div> footer ko band kiya -->
+    </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

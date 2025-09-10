@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150">
+  <defs>
+    <clipPath id="circleview">
+      <circle cx="75" cy="75" r="70"/>
+    </clipPath>
+  </defs>
+
+  <image xlink:href="logo.png"
+         width="150" height="150"
+         clip-path="url(#circleview)" />
+
+  <circle cx="75" cy="75" r="70"
+          fill="none" stroke="black" stroke-width="3"/>
+</svg>
